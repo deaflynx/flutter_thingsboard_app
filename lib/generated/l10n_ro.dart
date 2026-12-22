@@ -1689,23 +1689,17 @@ class SRo extends S {
   String get sortOldestFirst => 'Cele mai vechi întâi';
 
   @override
-  String get sortNameAsc => 'Nume A–Z';
+  String get sortNameAsc => 'Nume: A–Z';
 
   @override
-  String get sortNameDesc => 'Nume Z–A';
+  String get sortNameDesc => 'Nume: Z–A';
 
   @override
-  String get filterByProfile => 'Filtrează după profil';
+  String get sortDefault => 'Implicit';
 
   @override
   String get allProfiles => 'Toate profilurile';
 
   @override
   String get auditLogTypes => 'Tipuri de jurnal de audit';
-
-  @override
-  String get fullScreen => 'Ecran complet';
-
-  @override
-  String get exitFullScreen => 'Ieși din ecranul complet';
 }

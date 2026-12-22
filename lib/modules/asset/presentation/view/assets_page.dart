@@ -8,6 +8,8 @@ import 'package:thingsboard_app/config/routes/router.dart';
 
 import 'package:thingsboard_app/config/routes/v2/route_paths.dart';
 import 'package:thingsboard_app/core/entity/entity_list_controls.dart';
+import 'package:thingsboard_app/core/entity/entity_list_filters.dart';
+import 'package:thingsboard_app/generated/l10n.dart';
 import 'package:thingsboard_app/locator.dart';
 import 'package:thingsboard_app/modules/asset/presentation/widgets/assets_base.dart';
 import 'package:thingsboard_app/modules/asset/presentation/widgets/assets_list.dart';
@@ -51,19 +53,6 @@ class _AssetsPageState extends State<AssetsPage> {
       appBar = TbAppBar(
         title: Text(_pageLinkController.assetType ?? assetsList.title(context)),
         actions: [
-          EntitySortButton(
-            selected: _sort,
-            onSelected: (sort) {
-              setState(() => _sort = sort);
-              _pageLinkController.onSortOrder(sort.toSortOrder());
-            },
-          ),
-          ProfileFilterButton(
-            selected: _pageLinkController.assetType,
-            loadProfiles: ProfileNames.assetProfiles,
-            onSelected: (type) =>
-                setState(() => _pageLinkController.onAssetType(type)),
-          ),
           IconButton(
             icon: const Icon(Icons.search),
             onPressed: () {
@@ -74,9 +63,31 @@ class _AssetsPageState extends State<AssetsPage> {
                 // translate-me-ignore-next-line
                 '${assetType != null ? '&assetType=${Uri.encodeComponent(assetType)}' : ''}'
                 // translate-me-ignore-next-line
-                '${_sort != EntitySortOption.newestFirst ? '&sort=${_sort.name}' : ''}',
+                '${_sort != EntitySortOption.entityOptions.first ? '&sort=${_sort.name}' : ''}',
               );
             },
+          ),
+          EntityListFiltersButton<String>(
+            filters: EntityListFilters(
+              picked: {?_pageLinkController.assetType},
+              sort: _sort,
+            ),
+            section: EntityFilterSection(
+              title: S.of(context).assetProfile,
+              allLabel: S.of(context).allProfiles,
+              loadItems: ProfileNames.assetProfiles,
+              label: (_, name) => name,
+            ),
+            onChanged: (filters) => setState(() {
+              if (filters.sort != _sort) {
+                _sort = filters.sort;
+                _pageLinkController.onSortOrder(filters.sort.toSortOrder());
+              }
+              final type = filters.picked.firstOrNull;
+              if (type != _pageLinkController.assetType) {
+                _pageLinkController.onAssetType(type);
+              }
+            }),
           ),
         ],
       );

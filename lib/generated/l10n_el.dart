@@ -1691,23 +1691,17 @@ class SEl extends S {
   String get sortOldestFirst => 'Παλαιότερα πρώτα';
 
   @override
-  String get sortNameAsc => 'Όνομα Α–Ω';
+  String get sortNameAsc => 'Όνομα: Α–Ω';
 
   @override
-  String get sortNameDesc => 'Όνομα Ω–Α';
+  String get sortNameDesc => 'Όνομα: Ω–Α';
 
   @override
-  String get filterByProfile => 'Φιλτράρισμα κατά προφίλ';
+  String get sortDefault => 'Προεπιλογή';
 
   @override
   String get allProfiles => 'Όλα τα προφίλ';
 
   @override
   String get auditLogTypes => 'Τύποι καταγραφής ελέγχου';
-
-  @override
-  String get fullScreen => 'Πλήρης οθόνη';
-
-  @override
-  String get exitFullScreen => 'Έξοδος από πλήρη οθόνη';
 }

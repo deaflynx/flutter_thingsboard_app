@@ -3003,20 +3003,20 @@ abstract class S {
   /// No description provided for @sortNameAsc.
   ///
   /// In en, this message translates to:
-  /// **'Name A–Z'**
+  /// **'Name: A–Z'**
   String get sortNameAsc;
 
   /// No description provided for @sortNameDesc.
   ///
   /// In en, this message translates to:
-  /// **'Name Z–A'**
+  /// **'Name: Z–A'**
   String get sortNameDesc;
 
-  /// No description provided for @filterByProfile.
+  /// No description provided for @sortDefault.
   ///
   /// In en, this message translates to:
-  /// **'Filter by profile'**
-  String get filterByProfile;
+  /// **'Default'**
+  String get sortDefault;
 
   /// No description provided for @allProfiles.
   ///
@@ -3029,18 +3029,6 @@ abstract class S {
   /// In en, this message translates to:
   /// **'Audit log types'**
   String get auditLogTypes;
-
-  /// No description provided for @fullScreen.
-  ///
-  /// In en, this message translates to:
-  /// **'Full screen'**
-  String get fullScreen;
-
-  /// No description provided for @exitFullScreen.
-  ///
-  /// In en, this message translates to:
-  /// **'Exit full screen'**
-  String get exitFullScreen;
 }
 
 class _SDelegate extends LocalizationsDelegate<S> {

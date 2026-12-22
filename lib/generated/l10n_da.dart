@@ -1669,23 +1669,17 @@ class SDa extends S {
   String get sortOldestFirst => 'Ældste først';
 
   @override
-  String get sortNameAsc => 'Navn A–Å';
+  String get sortNameAsc => 'Navn: A–Å';
 
   @override
-  String get sortNameDesc => 'Navn Å–A';
+  String get sortNameDesc => 'Navn: Å–A';
 
   @override
-  String get filterByProfile => 'Filtrér efter profil';
+  String get sortDefault => 'Standard';
 
   @override
   String get allProfiles => 'Alle profiler';
 
   @override
   String get auditLogTypes => 'Revisionslogtyper';
-
-  @override
-  String get fullScreen => 'Fuld skærm';
-
-  @override
-  String get exitFullScreen => 'Afslut fuld skærm';
 }

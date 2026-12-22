@@ -577,11 +577,9 @@
   "sortBy": "Sırala",
   "sortNewestFirst": "Önce en yeni",
   "sortOldestFirst": "Önce en eski",
-  "sortNameAsc": "Ad A–Z",
-  "sortNameDesc": "Ad Z–A",
-  "filterByProfile": "Profile göre filtrele",
+  "sortNameAsc": "Ad: A–Z",
+  "sortNameDesc": "Ad: Z–A",
+  "sortDefault": "Varsayılan",
   "allProfiles": "Tüm profiller",
-  "auditLogTypes": "Denetim günlüğü türleri",
-  "fullScreen": "Tam ekran",
-  "exitFullScreen": "Tam ekrandan çık"
+  "auditLogTypes": "Denetim günlüğü türleri"
 }

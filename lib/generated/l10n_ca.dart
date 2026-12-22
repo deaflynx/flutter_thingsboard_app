@@ -1684,23 +1684,17 @@ class SCa extends S {
   String get sortOldestFirst => 'Més antics primer';
 
   @override
-  String get sortNameAsc => 'Nom A–Z';
+  String get sortNameAsc => 'Nom: A–Z';
 
   @override
-  String get sortNameDesc => 'Nom Z–A';
+  String get sortNameDesc => 'Nom: Z–A';
 
   @override
-  String get filterByProfile => 'Filtra per perfil';
+  String get sortDefault => 'Per defecte';
 
   @override
   String get allProfiles => 'Tots els perfils';
 
   @override
   String get auditLogTypes => 'Tipus de registre d\'auditoria';
-
-  @override
-  String get fullScreen => 'Pantalla completa';
-
-  @override
-  String get exitFullScreen => 'Surt de la pantalla completa';
 }

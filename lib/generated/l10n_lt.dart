@@ -1682,23 +1682,17 @@ class SLt extends S {
   String get sortOldestFirst => 'Seniausi pirmiau';
 
   @override
-  String get sortNameAsc => 'Pavadinimas A–Z';
+  String get sortNameAsc => 'Pavadinimas: A–Z';
 
   @override
-  String get sortNameDesc => 'Pavadinimas Z–A';
+  String get sortNameDesc => 'Pavadinimas: Z–A';
 
   @override
-  String get filterByProfile => 'Filtruoti pagal profilį';
+  String get sortDefault => 'Numatytasis';
 
   @override
   String get allProfiles => 'Visi profiliai';
 
   @override
   String get auditLogTypes => 'Audito žurnalo tipai';
-
-  @override
-  String get fullScreen => 'Visas ekranas';
-
-  @override
-  String get exitFullScreen => 'Išeiti iš viso ekrano';
 }

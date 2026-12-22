@@ -1685,23 +1685,17 @@ class SAr extends S {
   String get sortOldestFirst => 'الأقدم أولاً';
 
   @override
-  String get sortNameAsc => 'الاسم أ–ي';
+  String get sortNameAsc => 'الاسم: أ–ي';
 
   @override
-  String get sortNameDesc => 'الاسم ي–أ';
+  String get sortNameDesc => 'الاسم: ي–أ';
 
   @override
-  String get filterByProfile => 'تصفية حسب الملف الشخصي';
+  String get sortDefault => 'افتراضي';
 
   @override
   String get allProfiles => 'كل الملفات الشخصية';
 
   @override
   String get auditLogTypes => 'أنواع سجل التدقيق';
-
-  @override
-  String get fullScreen => 'ملء الشاشة';
-
-  @override
-  String get exitFullScreen => 'الخروج من ملء الشاشة';
 }

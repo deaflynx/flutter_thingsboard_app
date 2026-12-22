@@ -56,6 +56,14 @@ class _AlarmsPageState extends State<AlarmsPage>
                     style: TbTextStyles.titleXs,
                   ),
                   actions: [
+                    IconButton(
+                      icon: const Icon(Icons.search),
+                      onPressed: () {
+                        getIt<ThingsboardAppRouter>()
+                        // translate-me-ignore-next-line
+                        .navigateTo('${AlarmRoutes.alarms}?search=true');
+                      },
+                    ),
                     // AppBar stretches its actions to the toolbar height, and
                     // a Stack would keep the button at the top.
                     Center(
@@ -94,14 +102,6 @@ class _AlarmsPageState extends State<AlarmsPage>
                           ),
                         ],
                       ),
-                    ),
-                    IconButton(
-                      icon: const Icon(Icons.search),
-                      onPressed: () {
-                        getIt<ThingsboardAppRouter>()
-                        // translate-me-ignore-next-line
-                        .navigateTo('${AlarmRoutes.alarms}?search=true');
-                      },
                     ),
                   ],
                 ),

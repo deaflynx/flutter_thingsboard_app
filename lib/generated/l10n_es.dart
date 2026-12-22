@@ -1684,23 +1684,17 @@ class SEs extends S {
   String get sortOldestFirst => 'Más antiguos primero';
 
   @override
-  String get sortNameAsc => 'Nombre A–Z';
+  String get sortNameAsc => 'Nombre: A–Z';
 
   @override
-  String get sortNameDesc => 'Nombre Z–A';
+  String get sortNameDesc => 'Nombre: Z–A';
 
   @override
-  String get filterByProfile => 'Filtrar por perfil';
+  String get sortDefault => 'Predeterminado';
 
   @override
   String get allProfiles => 'Todos los perfiles';
 
   @override
   String get auditLogTypes => 'Tipos de registro de auditoría';
-
-  @override
-  String get fullScreen => 'Pantalla completa';
-
-  @override
-  String get exitFullScreen => 'Salir de pantalla completa';
 }

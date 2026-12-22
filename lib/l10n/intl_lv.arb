@@ -577,11 +577,9 @@
   "sortBy": "Kārtot",
   "sortNewestFirst": "Jaunākie vispirms",
   "sortOldestFirst": "Vecākie vispirms",
-  "sortNameAsc": "Nosaukums A–Z",
-  "sortNameDesc": "Nosaukums Z–A",
-  "filterByProfile": "Filtrēt pēc profila",
+  "sortNameAsc": "Nosaukums: A–Z",
+  "sortNameDesc": "Nosaukums: Z–A",
+  "sortDefault": "Noklusējums",
   "allProfiles": "Visi profili",
-  "auditLogTypes": "Audita žurnāla veidi",
-  "fullScreen": "Pilnekrāna režīms",
-  "exitFullScreen": "Iziet no pilnekrāna režīma"
+  "auditLogTypes": "Audita žurnāla veidi"
 }

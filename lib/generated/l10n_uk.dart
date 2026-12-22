@@ -1688,23 +1688,17 @@ class SUk extends S {
   String get sortOldestFirst => 'Спочатку старі';
 
   @override
-  String get sortNameAsc => 'Назва А–Я';
+  String get sortNameAsc => 'Назва: А–Я';
 
   @override
-  String get sortNameDesc => 'Назва Я–А';
+  String get sortNameDesc => 'Назва: Я–А';
 
   @override
-  String get filterByProfile => 'Фільтр за профілем';
+  String get sortDefault => 'За замовчуванням';
 
   @override
   String get allProfiles => 'Усі профілі';
 
   @override
   String get auditLogTypes => 'Типи журналу аудиту';
-
-  @override
-  String get fullScreen => 'На весь екран';
-
-  @override
-  String get exitFullScreen => 'Вийти з повноекранного режиму';
 }

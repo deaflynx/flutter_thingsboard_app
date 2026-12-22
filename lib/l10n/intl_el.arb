@@ -577,11 +577,9 @@
   "sortBy": "Ταξινόμηση",
   "sortNewestFirst": "Νεότερα πρώτα",
   "sortOldestFirst": "Παλαιότερα πρώτα",
-  "sortNameAsc": "Όνομα Α–Ω",
-  "sortNameDesc": "Όνομα Ω–Α",
-  "filterByProfile": "Φιλτράρισμα κατά προφίλ",
+  "sortNameAsc": "Όνομα: Α–Ω",
+  "sortNameDesc": "Όνομα: Ω–Α",
+  "sortDefault": "Προεπιλογή",
   "allProfiles": "Όλα τα προφίλ",
-  "auditLogTypes": "Τύποι καταγραφής ελέγχου",
-  "fullScreen": "Πλήρης οθόνη",
-  "exitFullScreen": "Έξοδος από πλήρη οθόνη"
+  "auditLogTypes": "Τύποι καταγραφής ελέγχου"
 }

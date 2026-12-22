@@ -577,11 +577,9 @@
   "sortBy": "Řadit",
   "sortNewestFirst": "Nejnovější první",
   "sortOldestFirst": "Nejstarší první",
-  "sortNameAsc": "Název A–Z",
-  "sortNameDesc": "Název Z–A",
-  "filterByProfile": "Filtrovat podle profilu",
+  "sortNameAsc": "Název: A–Z",
+  "sortNameDesc": "Název: Z–A",
+  "sortDefault": "Výchozí",
   "allProfiles": "Všechny profily",
-  "auditLogTypes": "Typy auditních záznamů",
-  "fullScreen": "Celá obrazovka",
-  "exitFullScreen": "Ukončit celou obrazovku"
+  "auditLogTypes": "Typy auditních záznamů"
 }

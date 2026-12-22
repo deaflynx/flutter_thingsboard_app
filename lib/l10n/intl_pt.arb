@@ -577,11 +577,9 @@
   "sortBy": "Ordenar",
   "sortNewestFirst": "Mais recentes primeiro",
   "sortOldestFirst": "Mais antigos primeiro",
-  "sortNameAsc": "Nome A–Z",
-  "sortNameDesc": "Nome Z–A",
-  "filterByProfile": "Filtrar por perfil",
+  "sortNameAsc": "Nome: A–Z",
+  "sortNameDesc": "Nome: Z–A",
+  "sortDefault": "Padrão",
   "allProfiles": "Todos os perfis",
-  "auditLogTypes": "Tipos de log de auditoria",
-  "fullScreen": "Tela cheia",
-  "exitFullScreen": "Sair da tela cheia"
+  "auditLogTypes": "Tipos de log de auditoria"
 }

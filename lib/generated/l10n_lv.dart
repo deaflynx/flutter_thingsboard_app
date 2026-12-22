@@ -1671,23 +1671,17 @@ class SLv extends S {
   String get sortOldestFirst => 'Vecākie vispirms';
 
   @override
-  String get sortNameAsc => 'Nosaukums A–Z';
+  String get sortNameAsc => 'Nosaukums: A–Z';
 
   @override
-  String get sortNameDesc => 'Nosaukums Z–A';
+  String get sortNameDesc => 'Nosaukums: Z–A';
 
   @override
-  String get filterByProfile => 'Filtrēt pēc profila';
+  String get sortDefault => 'Noklusējums';
 
   @override
   String get allProfiles => 'Visi profili';
 
   @override
   String get auditLogTypes => 'Audita žurnāla veidi';
-
-  @override
-  String get fullScreen => 'Pilnekrāna režīms';
-
-  @override
-  String get exitFullScreen => 'Iziet no pilnekrāna režīma';
 }

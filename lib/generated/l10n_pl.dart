@@ -1694,23 +1694,17 @@ class SPl extends S {
   String get sortOldestFirst => 'Najstarsze najpierw';
 
   @override
-  String get sortNameAsc => 'Nazwa A–Z';
+  String get sortNameAsc => 'Nazwa: A–Z';
 
   @override
-  String get sortNameDesc => 'Nazwa Z–A';
+  String get sortNameDesc => 'Nazwa: Z–A';
 
   @override
-  String get filterByProfile => 'Filtruj według profilu';
+  String get sortDefault => 'Domyślnie';
 
   @override
   String get allProfiles => 'Wszystkie profile';
 
   @override
   String get auditLogTypes => 'Typy dziennika audytu';
-
-  @override
-  String get fullScreen => 'Pełny ekran';
-
-  @override
-  String get exitFullScreen => 'Zamknij pełny ekran';
 }

@@ -33,7 +33,7 @@ class _CustomersPageState extends State<CustomersPage> {
     ..onSortOrder(_sortOrder(widget.sort));
   late EntitySortOption _sort = widget.sort;
 
-  static SortOrder _sortOrder(EntitySortOption sort) =>
+  static SortOrder? _sortOrder(EntitySortOption sort) =>
       sort.toSortOrder(nameProperty: 'title');
 
   @override
@@ -51,13 +51,6 @@ class _CustomersPageState extends State<CustomersPage> {
       appBar = TbAppBar(
         title: Text(customersList.title(context)),
         actions: [
-          EntitySortButton(
-            selected: _sort,
-            onSelected: (sort) {
-              setState(() => _sort = sort);
-              _pageLinkController.onSortOrder(_sortOrder(sort));
-            },
-          ),
           IconButton(
             icon: const Icon(Icons.search),
             onPressed: () {
@@ -65,9 +58,16 @@ class _CustomersPageState extends State<CustomersPage> {
               getIt<ThingsboardAppRouter>().navigateTo(
                 '${CustomerRoutes.customers}?search=true'
                 // translate-me-ignore-next-line
-                '${_sort != EntitySortOption.newestFirst ? '&sort=${_sort.name}' : ''}',
+                '${_sort != EntitySortOption.entityOptions.first ? '&sort=${_sort.name}' : ''}',
               );
             },
+          ),
+          EntitySortButton(
+            sort: _sort,
+            onChanged: (sort) => setState(() {
+              _sort = sort;
+              _pageLinkController.onSortOrder(_sortOrder(sort));
+            }),
           ),
         ],
       );

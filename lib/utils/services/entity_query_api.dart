@@ -139,7 +139,8 @@ abstract class EntityQueryApi {
             ..direction = d,
         );
     return switch (sort) {
-      EntitySortOption.newestFirst => order(
+      // The device list has no server order of its own.
+      EntitySortOption.newestFirst || EntitySortOption.serverOrder => order(
         EntityKeyType.ENTITY_FIELD,
         'createdTime',
         Direction.DESC,

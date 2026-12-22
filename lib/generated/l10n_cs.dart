@@ -1687,23 +1687,17 @@ class SCs extends S {
   String get sortOldestFirst => 'Nejstarší první';
 
   @override
-  String get sortNameAsc => 'Název A–Z';
+  String get sortNameAsc => 'Název: A–Z';
 
   @override
-  String get sortNameDesc => 'Název Z–A';
+  String get sortNameDesc => 'Název: Z–A';
 
   @override
-  String get filterByProfile => 'Filtrovat podle profilu';
+  String get sortDefault => 'Výchozí';
 
   @override
   String get allProfiles => 'Všechny profily';
 
   @override
   String get auditLogTypes => 'Typy auditních záznamů';
-
-  @override
-  String get fullScreen => 'Celá obrazovka';
-
-  @override
-  String get exitFullScreen => 'Ukončit celou obrazovku';
 }

@@ -577,11 +577,9 @@
   "sortBy": "დალაგება",
   "sortNewestFirst": "ჯერ უახლესი",
   "sortOldestFirst": "ჯერ უძველესი",
-  "sortNameAsc": "სახელი A–Z",
-  "sortNameDesc": "სახელი Z–A",
-  "filterByProfile": "პროფილით გაფილტვრა",
+  "sortNameAsc": "სახელი: A–Z",
+  "sortNameDesc": "სახელი: Z–A",
+  "sortDefault": "ნაგულისხმევი",
   "allProfiles": "ყველა პროფილი",
-  "auditLogTypes": "აუდიტის ჟურნალის ტიპები",
-  "fullScreen": "სრული ეკრანი",
-  "exitFullScreen": "სრული ეკრანიდან გასვლა"
+  "auditLogTypes": "აუდიტის ჟურნალის ტიპები"
 }

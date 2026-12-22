@@ -1630,23 +1630,17 @@ class SJa extends S {
   String get sortOldestFirst => '古い順';
 
   @override
-  String get sortNameAsc => '名前 A–Z';
+  String get sortNameAsc => '名前：A–Z';
 
   @override
-  String get sortNameDesc => '名前 Z–A';
+  String get sortNameDesc => '名前：Z–A';
 
   @override
-  String get filterByProfile => 'プロファイルで絞り込む';
+  String get sortDefault => 'デフォルト';
 
   @override
   String get allProfiles => 'すべてのプロファイル';
 
   @override
   String get auditLogTypes => '監査ログタイプ';
-
-  @override
-  String get fullScreen => '全画面表示';
-
-  @override
-  String get exitFullScreen => '全画面表示を終了';
 }

@@ -1681,23 +1681,17 @@ class SKa extends S {
   String get sortOldestFirst => 'ჯერ უძველესი';
 
   @override
-  String get sortNameAsc => 'სახელი A–Z';
+  String get sortNameAsc => 'სახელი: A–Z';
 
   @override
-  String get sortNameDesc => 'სახელი Z–A';
+  String get sortNameDesc => 'სახელი: Z–A';
 
   @override
-  String get filterByProfile => 'პროფილით გაფილტვრა';
+  String get sortDefault => 'ნაგულისხმევი';
 
   @override
   String get allProfiles => 'ყველა პროფილი';
 
   @override
   String get auditLogTypes => 'აუდიტის ჟურნალის ტიპები';
-
-  @override
-  String get fullScreen => 'სრული ეკრანი';
-
-  @override
-  String get exitFullScreen => 'სრული ეკრანიდან გასვლა';
 }

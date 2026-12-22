@@ -577,11 +577,9 @@
   "sortBy": "排序",
   "sortNewestFirst": "最新优先",
   "sortOldestFirst": "最早优先",
-  "sortNameAsc": "名称 A–Z",
-  "sortNameDesc": "名称 Z–A",
-  "filterByProfile": "按配置文件筛选",
+  "sortNameAsc": "名称：A–Z",
+  "sortNameDesc": "名称：Z–A",
+  "sortDefault": "默认",
   "allProfiles": "所有配置文件",
-  "auditLogTypes": "审计日志类型",
-  "fullScreen": "全屏",
-  "exitFullScreen": "退出全屏"
+  "auditLogTypes": "审计日志类型"
 }

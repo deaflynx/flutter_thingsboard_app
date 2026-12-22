@@ -1687,23 +1687,17 @@ class SSl extends S {
   String get sortOldestFirst => 'Najstarejše najprej';
 
   @override
-  String get sortNameAsc => 'Ime A–Ž';
+  String get sortNameAsc => 'Ime: A–Ž';
 
   @override
-  String get sortNameDesc => 'Ime Ž–A';
+  String get sortNameDesc => 'Ime: Ž–A';
 
   @override
-  String get filterByProfile => 'Filtriraj po profilu';
+  String get sortDefault => 'Privzeto';
 
   @override
   String get allProfiles => 'Vsi profili';
 
   @override
   String get auditLogTypes => 'Vrste revizijskega dnevnika';
-
-  @override
-  String get fullScreen => 'Celozaslonski način';
-
-  @override
-  String get exitFullScreen => 'Zapri celozaslonski način';
 }

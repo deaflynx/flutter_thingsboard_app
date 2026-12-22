@@ -1668,23 +1668,17 @@ class SNo extends S {
   String get sortOldestFirst => 'Eldste først';
 
   @override
-  String get sortNameAsc => 'Navn A–Å';
+  String get sortNameAsc => 'Navn: A–Å';
 
   @override
-  String get sortNameDesc => 'Navn Å–A';
+  String get sortNameDesc => 'Navn: Å–A';
 
   @override
-  String get filterByProfile => 'Filtrer etter profil';
+  String get sortDefault => 'Standard';
 
   @override
   String get allProfiles => 'Alle profiler';
 
   @override
   String get auditLogTypes => 'Revisjonsloggtyper';
-
-  @override
-  String get fullScreen => 'Fullskjerm';
-
-  @override
-  String get exitFullScreen => 'Avslutt fullskjerm';
 }

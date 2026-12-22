@@ -1681,23 +1681,17 @@ class SPt extends S {
   String get sortOldestFirst => 'Mais antigos primeiro';
 
   @override
-  String get sortNameAsc => 'Nome A–Z';
+  String get sortNameAsc => 'Nome: A–Z';
 
   @override
-  String get sortNameDesc => 'Nome Z–A';
+  String get sortNameDesc => 'Nome: Z–A';
 
   @override
-  String get filterByProfile => 'Filtrar por perfil';
+  String get sortDefault => 'Padrão';
 
   @override
   String get allProfiles => 'Todos os perfis';
 
   @override
   String get auditLogTypes => 'Tipos de log de auditoria';
-
-  @override
-  String get fullScreen => 'Tela cheia';
-
-  @override
-  String get exitFullScreen => 'Sair da tela cheia';
 }

@@ -1682,23 +1682,17 @@ class SFr extends S {
   String get sortOldestFirst => 'Plus anciens d\'abord';
 
   @override
-  String get sortNameAsc => 'Nom A–Z';
+  String get sortNameAsc => 'Nom : A–Z';
 
   @override
-  String get sortNameDesc => 'Nom Z–A';
+  String get sortNameDesc => 'Nom : Z–A';
 
   @override
-  String get filterByProfile => 'Filtrer par profil';
+  String get sortDefault => 'Par défaut';
 
   @override
   String get allProfiles => 'Tous les profils';
 
   @override
   String get auditLogTypes => 'Types de journal d’audit';
-
-  @override
-  String get fullScreen => 'Plein écran';
-
-  @override
-  String get exitFullScreen => 'Quitter le plein écran';
 }

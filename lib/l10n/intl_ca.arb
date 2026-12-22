@@ -577,11 +577,9 @@
   "sortBy": "Ordena",
   "sortNewestFirst": "Més recents primer",
   "sortOldestFirst": "Més antics primer",
-  "sortNameAsc": "Nom A–Z",
-  "sortNameDesc": "Nom Z–A",
-  "filterByProfile": "Filtra per perfil",
+  "sortNameAsc": "Nom: A–Z",
+  "sortNameDesc": "Nom: Z–A",
+  "sortDefault": "Per defecte",
   "allProfiles": "Tots els perfils",
-  "auditLogTypes": "Tipus de registre d'auditoria",
-  "fullScreen": "Pantalla completa",
-  "exitFullScreen": "Surt de la pantalla completa"
+  "auditLogTypes": "Tipus de registre d'auditoria"
 }

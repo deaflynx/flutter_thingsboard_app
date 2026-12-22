@@ -577,11 +577,9 @@
   "sortBy": "排序",
   "sortNewestFirst": "最新優先",
   "sortOldestFirst": "最舊優先",
-  "sortNameAsc": "名稱 A–Z",
-  "sortNameDesc": "名稱 Z–A",
-  "filterByProfile": "依設定檔篩選",
+  "sortNameAsc": "名稱：A–Z",
+  "sortNameDesc": "名稱：Z–A",
+  "sortDefault": "預設",
   "allProfiles": "所有設定檔",
-  "auditLogTypes": "稽核記錄類型",
-  "fullScreen": "全螢幕",
-  "exitFullScreen": "退出全螢幕"
+  "auditLogTypes": "稽核記錄類型"
 }

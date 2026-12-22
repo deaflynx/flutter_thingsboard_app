@@ -1672,23 +1672,17 @@ class SHi extends S {
   String get sortOldestFirst => 'पुराने पहले';
 
   @override
-  String get sortNameAsc => 'नाम A–Z';
+  String get sortNameAsc => 'नाम: A–Z';
 
   @override
-  String get sortNameDesc => 'नाम Z–A';
+  String get sortNameDesc => 'नाम: Z–A';
 
   @override
-  String get filterByProfile => 'प्रोफ़ाइल के अनुसार फ़िल्टर करें';
+  String get sortDefault => 'डिफ़ॉल्ट';
 
   @override
   String get allProfiles => 'सभी प्रोफ़ाइल';
 
   @override
   String get auditLogTypes => 'ऑडिट लॉग प्रकार';
-
-  @override
-  String get fullScreen => 'पूर्ण स्क्रीन';
-
-  @override
-  String get exitFullScreen => 'पूर्ण स्क्रीन से बाहर निकलें';
 }

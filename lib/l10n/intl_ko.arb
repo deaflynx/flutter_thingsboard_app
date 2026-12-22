@@ -577,11 +577,9 @@
   "sortBy": "정렬",
   "sortNewestFirst": "최신순",
   "sortOldestFirst": "오래된순",
-  "sortNameAsc": "이름 A–Z",
-  "sortNameDesc": "이름 Z–A",
-  "filterByProfile": "프로필로 필터링",
+  "sortNameAsc": "이름: A–Z",
+  "sortNameDesc": "이름: Z–A",
+  "sortDefault": "기본값",
   "allProfiles": "모든 프로필",
-  "auditLogTypes": "감사 로그 유형",
-  "fullScreen": "전체 화면",
-  "exitFullScreen": "전체 화면 종료"
+  "auditLogTypes": "감사 로그 유형"
 }

@@ -1668,23 +1668,17 @@ class SEn extends S {
   String get sortOldestFirst => 'Oldest first';
 
   @override
-  String get sortNameAsc => 'Name A–Z';
+  String get sortNameAsc => 'Name: A–Z';
 
   @override
-  String get sortNameDesc => 'Name Z–A';
+  String get sortNameDesc => 'Name: Z–A';
 
   @override
-  String get filterByProfile => 'Filter by profile';
+  String get sortDefault => 'Default';
 
   @override
   String get allProfiles => 'All profiles';
 
   @override
   String get auditLogTypes => 'Audit log types';
-
-  @override
-  String get fullScreen => 'Full screen';
-
-  @override
-  String get exitFullScreen => 'Exit full screen';
 }

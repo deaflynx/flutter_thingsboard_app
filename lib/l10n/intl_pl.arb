@@ -577,11 +577,9 @@
   "sortBy": "Sortuj",
   "sortNewestFirst": "Najnowsze najpierw",
   "sortOldestFirst": "Najstarsze najpierw",
-  "sortNameAsc": "Nazwa A–Z",
-  "sortNameDesc": "Nazwa Z–A",
-  "filterByProfile": "Filtruj według profilu",
+  "sortNameAsc": "Nazwa: A–Z",
+  "sortNameDesc": "Nazwa: Z–A",
+  "sortDefault": "Domyślnie",
   "allProfiles": "Wszystkie profile",
-  "auditLogTypes": "Typy dziennika audytu",
-  "fullScreen": "Pełny ekran",
-  "exitFullScreen": "Zamknij pełny ekran"
+  "auditLogTypes": "Typy dziennika audytu"
 }

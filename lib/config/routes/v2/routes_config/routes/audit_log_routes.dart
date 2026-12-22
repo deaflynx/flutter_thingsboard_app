@@ -21,7 +21,10 @@ final auditLogRoutes = [
       return AuditLogsPage(
         searchMode: params['search'] == 'true',
         actionTypes: actionTypesFromParam(params['types']),
-        sort: EntitySortOption.fromName(params['sort']),
+        sort: EntitySortOption.fromName(
+          params['sort'],
+          AuditLogsPage.sortOptions,
+        ),
       );
     },
   ),

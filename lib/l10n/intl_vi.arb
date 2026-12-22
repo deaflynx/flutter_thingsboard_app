@@ -552,11 +552,9 @@
   "sortBy": "Sắp xếp",
   "sortNewestFirst": "Mới nhất trước",
   "sortOldestFirst": "Cũ nhất trước",
-  "sortNameAsc": "Tên A–Z",
-  "sortNameDesc": "Tên Z–A",
-  "filterByProfile": "Lọc theo hồ sơ",
+  "sortNameAsc": "Tên: A–Z",
+  "sortNameDesc": "Tên: Z–A",
+  "sortDefault": "Mặc định",
   "allProfiles": "Tất cả hồ sơ",
-  "auditLogTypes": "Các loại nhật ký kiểm tra",
-  "fullScreen": "Toàn màn hình",
-  "exitFullScreen": "Thoát toàn màn hình"
+  "auditLogTypes": "Các loại nhật ký kiểm tra"
 }

@@ -1634,23 +1634,17 @@ class SKo extends S {
   String get sortOldestFirst => '오래된순';
 
   @override
-  String get sortNameAsc => '이름 A–Z';
+  String get sortNameAsc => '이름: A–Z';
 
   @override
-  String get sortNameDesc => '이름 Z–A';
+  String get sortNameDesc => '이름: Z–A';
 
   @override
-  String get filterByProfile => '프로필로 필터링';
+  String get sortDefault => '기본값';
 
   @override
   String get allProfiles => '모든 프로필';
 
   @override
   String get auditLogTypes => '감사 로그 유형';
-
-  @override
-  String get fullScreen => '전체 화면';
-
-  @override
-  String get exitFullScreen => '전체 화면 종료';
 }

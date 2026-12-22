@@ -577,11 +577,9 @@
   "sortBy": "Razvrsti",
   "sortNewestFirst": "Najnovejše najprej",
   "sortOldestFirst": "Najstarejše najprej",
-  "sortNameAsc": "Ime A–Ž",
-  "sortNameDesc": "Ime Ž–A",
-  "filterByProfile": "Filtriraj po profilu",
+  "sortNameAsc": "Ime: A–Ž",
+  "sortNameDesc": "Ime: Ž–A",
+  "sortDefault": "Privzeto",
   "allProfiles": "Vsi profili",
-  "auditLogTypes": "Vrste revizijskega dnevnika",
-  "fullScreen": "Celozaslonski način",
-  "exitFullScreen": "Zapri celozaslonski način"
+  "auditLogTypes": "Vrste revizijskega dnevnika"
 }

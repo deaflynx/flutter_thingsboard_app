@@ -177,7 +177,7 @@ class PageLinkController extends PageKeyController<PageLink> {
     notifyListeners();
   }
 
-  void onSortOrder(SortOrder sortOrder) {
+  void onSortOrder(SortOrder? sortOrder) {
     value.pageKey.page = 0;
     value.pageKey.sortOrder = sortOrder;
     notifyListeners();
@@ -204,7 +204,7 @@ class TimePageLinkController extends PageKeyController<TimePageLink> {
     notifyListeners();
   }
 
-  void onSortOrder(SortOrder sortOrder) {
+  void onSortOrder(SortOrder? sortOrder) {
     value.pageKey.page = 0;
     value.pageKey.sortOrder = sortOrder;
     notifyListeners();

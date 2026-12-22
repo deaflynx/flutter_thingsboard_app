@@ -577,11 +577,9 @@
   "sortBy": "Sortér",
   "sortNewestFirst": "Nyeste først",
   "sortOldestFirst": "Ældste først",
-  "sortNameAsc": "Navn A–Å",
-  "sortNameDesc": "Navn Å–A",
-  "filterByProfile": "Filtrér efter profil",
+  "sortNameAsc": "Navn: A–Å",
+  "sortNameDesc": "Navn: Å–A",
+  "sortDefault": "Standard",
   "allProfiles": "Alle profiler",
-  "auditLogTypes": "Revisionslogtyper",
-  "fullScreen": "Fuld skærm",
-  "exitFullScreen": "Afslut fuld skærm"
+  "auditLogTypes": "Revisionslogtyper"
 }

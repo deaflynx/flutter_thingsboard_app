@@ -577,11 +577,9 @@
   "sortBy": "ترتيب",
   "sortNewestFirst": "الأحدث أولاً",
   "sortOldestFirst": "الأقدم أولاً",
-  "sortNameAsc": "الاسم أ–ي",
-  "sortNameDesc": "الاسم ي–أ",
-  "filterByProfile": "تصفية حسب الملف الشخصي",
+  "sortNameAsc": "الاسم: أ–ي",
+  "sortNameDesc": "الاسم: ي–أ",
+  "sortDefault": "افتراضي",
   "allProfiles": "كل الملفات الشخصية",
-  "auditLogTypes": "أنواع سجل التدقيق",
-  "fullScreen": "ملء الشاشة",
-  "exitFullScreen": "الخروج من ملء الشاشة"
+  "auditLogTypes": "أنواع سجل التدقيق"
 }

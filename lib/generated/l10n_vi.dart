@@ -1665,23 +1665,17 @@ class SVi extends S {
   String get sortOldestFirst => 'Cũ nhất trước';
 
   @override
-  String get sortNameAsc => 'Tên A–Z';
+  String get sortNameAsc => 'Tên: A–Z';
 
   @override
-  String get sortNameDesc => 'Tên Z–A';
+  String get sortNameDesc => 'Tên: Z–A';
 
   @override
-  String get filterByProfile => 'Lọc theo hồ sơ';
+  String get sortDefault => 'Mặc định';
 
   @override
   String get allProfiles => 'Tất cả hồ sơ';
 
   @override
   String get auditLogTypes => 'Các loại nhật ký kiểm tra';
-
-  @override
-  String get fullScreen => 'Toàn màn hình';
-
-  @override
-  String get exitFullScreen => 'Thoát toàn màn hình';
 }

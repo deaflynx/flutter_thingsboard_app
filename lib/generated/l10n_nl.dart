@@ -1674,25 +1674,19 @@ class SNl extends S {
   String get sortOldestFirst => 'Oudste eerst';
 
   @override
-  String get sortNameAsc => 'Naam A–Z';
+  String get sortNameAsc => 'Naam: A–Z';
 
   @override
-  String get sortNameDesc => 'Naam Z–A';
+  String get sortNameDesc => 'Naam: Z–A';
 
   @override
-  String get filterByProfile => 'Filteren op profiel';
+  String get sortDefault => 'Standaard';
 
   @override
   String get allProfiles => 'Alle profielen';
 
   @override
   String get auditLogTypes => 'Auditlogtypen';
-
-  @override
-  String get fullScreen => 'Volledig scherm';
-
-  @override
-  String get exitFullScreen => 'Volledig scherm sluiten';
 }
 
 /// The translations for Dutch Flemish, as used in Belgium (`nl_BE`).

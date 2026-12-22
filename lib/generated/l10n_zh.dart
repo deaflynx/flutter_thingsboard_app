@@ -1609,25 +1609,19 @@ class SZh extends S {
   String get sortOldestFirst => '最早优先';
 
   @override
-  String get sortNameAsc => '名称 A–Z';
+  String get sortNameAsc => '名称：A–Z';
 
   @override
-  String get sortNameDesc => '名称 Z–A';
+  String get sortNameDesc => '名称：Z–A';
 
   @override
-  String get filterByProfile => '按配置文件筛选';
+  String get sortDefault => '默认';
 
   @override
   String get allProfiles => '所有配置文件';
 
   @override
   String get auditLogTypes => '审计日志类型';
-
-  @override
-  String get fullScreen => '全屏';
-
-  @override
-  String get exitFullScreen => '退出全屏';
 }
 
 /// The translations for Chinese, as used in China (`zh_CN`).
@@ -3245,23 +3239,17 @@ class SZhTw extends SZh {
   String get sortOldestFirst => '最舊優先';
 
   @override
-  String get sortNameAsc => '名稱 A–Z';
+  String get sortNameAsc => '名稱：A–Z';
 
   @override
-  String get sortNameDesc => '名稱 Z–A';
+  String get sortNameDesc => '名稱：Z–A';
 
   @override
-  String get filterByProfile => '依設定檔篩選';
+  String get sortDefault => '預設';
 
   @override
   String get allProfiles => '所有設定檔';
 
   @override
   String get auditLogTypes => '稽核記錄類型';
-
-  @override
-  String get fullScreen => '全螢幕';
-
-  @override
-  String get exitFullScreen => '退出全螢幕';
 }

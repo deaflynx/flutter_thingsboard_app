@@ -1681,23 +1681,17 @@ class SDe extends S {
   String get sortOldestFirst => 'Älteste zuerst';
 
   @override
-  String get sortNameAsc => 'Name A–Z';
+  String get sortNameAsc => 'Name: A–Z';
 
   @override
-  String get sortNameDesc => 'Name Z–A';
+  String get sortNameDesc => 'Name: Z–A';
 
   @override
-  String get filterByProfile => 'Nach Profil filtern';
+  String get sortDefault => 'Standard';
 
   @override
   String get allProfiles => 'Alle Profile';
 
   @override
   String get auditLogTypes => 'Audit-Protokoll-Typen';
-
-  @override
-  String get fullScreen => 'Vollbild';
-
-  @override
-  String get exitFullScreen => 'Vollbild beenden';
 }

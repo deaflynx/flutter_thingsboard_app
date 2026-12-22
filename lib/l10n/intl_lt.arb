@@ -577,11 +577,9 @@
   "sortBy": "Rikiuoti",
   "sortNewestFirst": "Naujausi pirmiau",
   "sortOldestFirst": "Seniausi pirmiau",
-  "sortNameAsc": "Pavadinimas A–Z",
-  "sortNameDesc": "Pavadinimas Z–A",
-  "filterByProfile": "Filtruoti pagal profilį",
+  "sortNameAsc": "Pavadinimas: A–Z",
+  "sortNameDesc": "Pavadinimas: Z–A",
+  "sortDefault": "Numatytasis",
   "allProfiles": "Visi profiliai",
-  "auditLogTypes": "Audito žurnalo tipai",
-  "fullScreen": "Visas ekranas",
-  "exitFullScreen": "Išeiti iš viso ekrano"
+  "auditLogTypes": "Audito žurnalo tipai"
 }

@@ -12,7 +12,7 @@ import 'package:thingsboard_client/thingsboard_client.dart';
 void main() {
   group('EntitySortOption.toSortOrder', () {
     test('sorts by created time, newest first, by default', () {
-      final order = EntitySortOption.newestFirst.toSortOrder();
+      final order = EntitySortOption.newestFirst.toSortOrder()!;
       expect(order.property, 'createdTime');
       expect(order.direction, Direction.DESC);
     });
@@ -20,7 +20,7 @@ void main() {
     test('sorts customers by title', () {
       final order = EntitySortOption.nameDesc.toSortOrder(
         nameProperty: 'title',
-      );
+      )!;
       expect(order.property, 'title');
       expect(order.direction, Direction.DESC);
     });
@@ -29,6 +29,37 @@ void main() {
       expect(EntitySortOption.fromName('nameAsc'), EntitySortOption.nameAsc);
       expect(EntitySortOption.fromName(null), EntitySortOption.newestFirst);
       expect(EntitySortOption.fromName('bogus'), EntitySortOption.newestFirst);
+      const dashboards = EntitySortOption.dashboardOptions;
+      expect(
+        EntitySortOption.fromName(null, dashboards),
+        EntitySortOption.serverOrder,
+      );
+      expect(
+        EntitySortOption.fromName('nameDesc', dashboards),
+        EntitySortOption.nameDesc,
+      );
+    });
+
+    test('an order the list does not offer gives its default', () {
+      expect(
+        EntitySortOption.fromName('serverOrder'),
+        EntitySortOption.newestFirst,
+      );
+      expect(
+        EntitySortOption.fromName('nameAsc', const [
+          EntitySortOption.newestFirst,
+          EntitySortOption.oldestFirst,
+        ]),
+        EntitySortOption.newestFirst,
+      );
+    });
+
+    test('the default dashboards order sends no sort order', () {
+      expect(EntitySortOption.serverOrder.toSortOrder(), isNull);
+      expect(
+        EntitySortOption.dashboardOptions.first,
+        EntitySortOption.serverOrder,
+      );
     });
   });
 

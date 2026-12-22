@@ -1670,23 +1670,17 @@ class STr extends S {
   String get sortOldestFirst => 'Önce en eski';
 
   @override
-  String get sortNameAsc => 'Ad A–Z';
+  String get sortNameAsc => 'Ad: A–Z';
 
   @override
-  String get sortNameDesc => 'Ad Z–A';
+  String get sortNameDesc => 'Ad: Z–A';
 
   @override
-  String get filterByProfile => 'Profile göre filtrele';
+  String get sortDefault => 'Varsayılan';
 
   @override
   String get allProfiles => 'Tüm profiller';
 
   @override
   String get auditLogTypes => 'Denetim günlüğü türleri';
-
-  @override
-  String get fullScreen => 'Tam ekran';
-
-  @override
-  String get exitFullScreen => 'Tam ekrandan çık';
 }

@@ -1680,23 +1680,17 @@ class SIt extends S {
   String get sortOldestFirst => 'Meno recenti prima';
 
   @override
-  String get sortNameAsc => 'Nome A–Z';
+  String get sortNameAsc => 'Nome: A–Z';
 
   @override
-  String get sortNameDesc => 'Nome Z–A';
+  String get sortNameDesc => 'Nome: Z–A';
 
   @override
-  String get filterByProfile => 'Filtra per profilo';
+  String get sortDefault => 'Predefinito';
 
   @override
   String get allProfiles => 'Tutti i profili';
 
   @override
   String get auditLogTypes => 'Tipi di log di audit';
-
-  @override
-  String get fullScreen => 'Schermo intero';
-
-  @override
-  String get exitFullScreen => 'Esci da schermo intero';
 }

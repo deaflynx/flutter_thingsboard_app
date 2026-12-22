@@ -577,11 +577,9 @@
   "sortBy": "Sortează",
   "sortNewestFirst": "Cele mai noi întâi",
   "sortOldestFirst": "Cele mai vechi întâi",
-  "sortNameAsc": "Nume A–Z",
-  "sortNameDesc": "Nume Z–A",
-  "filterByProfile": "Filtrează după profil",
+  "sortNameAsc": "Nume: A–Z",
+  "sortNameDesc": "Nume: Z–A",
+  "sortDefault": "Implicit",
   "allProfiles": "Toate profilurile",
-  "auditLogTypes": "Tipuri de jurnal de audit",
-  "fullScreen": "Ecran complet",
-  "exitFullScreen": "Ieși din ecranul complet"
+  "auditLogTypes": "Tipuri de jurnal de audit"
 }
