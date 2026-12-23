@@ -5,6 +5,7 @@
 
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:thingsboard_app/locator.dart';
@@ -27,6 +28,7 @@ void main() {
     WidgetTester tester, {
     required double textScale,
     Size cell = const Size(156, 150),
+    String title = 'Rule Engine Statistics',
   }) async {
     await tester.pumpWidget(
       MaterialApp(
@@ -37,9 +39,7 @@ void main() {
             child: SizedBox.fromSize(
               size: cell,
               child: DashboardGridCard(
-                dashboard: DashboardInfo(
-                  (b) => b..title = 'Rule Engine Statistics',
-                ),
+                dashboard: DashboardInfo((b) => b..title = title),
               ),
             ),
           ),
@@ -76,4 +76,32 @@ void main() {
 
     expect(tester.takeException(), isNull);
   });
+
+  // The cell the Home grid gives a card on an iPhone SE: two columns at the
+  // normal text size, one above it.
+  for (final (textScale, cell) in [
+    (1.0, const Size(156, 150)),
+    (2.0, const Size(343, 330)),
+    (3.2, const Size(343, 330)),
+  ]) {
+    testWidgets('a 255-character name takes at most two lines at '
+        '${textScale}x', (tester) async {
+      final name = List.filled(51, 'Name ').join().substring(0, 255);
+      await pumpCard(tester, textScale: textScale, cell: cell, title: name);
+
+      expect(tester.takeException(), isNull);
+      final paragraph = tester.renderObject<RenderParagraph>(
+        find.descendant(
+          of: find.byType(AutoSizeText),
+          matching: find.byType(RichText),
+        ),
+      );
+      expect(paragraph.maxLines, lessThanOrEqualTo(2));
+      // Both lines are shown, not cut off by the title band.
+      expect(
+        paragraph.textSize.height,
+        lessThanOrEqualTo(paragraph.size.height + 0.5),
+      );
+    });
+  }
 }

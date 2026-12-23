@@ -353,6 +353,22 @@ void main() {
       }
     });
 
+    testWidgets('Sign up stays pinned and the sign-in row ends the form', (
+      tester,
+    ) async {
+      await _pump(tester, const SignUpPage());
+
+      final signUp = tester.getRect(_button(s.signUp));
+      expect(signUp.bottom, lessThanOrEqualTo(667));
+      final signIn = find.text(s.alreadyHaveAnAccount);
+      expect(tester.getRect(signIn).top, greaterThan(667));
+
+      await tester.ensureVisible(signIn);
+      await tester.pumpAndSettle();
+      expect(tester.getRect(signIn).bottom, lessThanOrEqualTo(signUp.top));
+      expect(tester.getRect(_button(s.signUp)), signUp);
+    });
+
     for (final (name, page) in [
       (
         'privacy policy',

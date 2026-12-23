@@ -33,6 +33,7 @@ import 'package:thingsboard_app/utils/services/wl_provider.dart';
 import 'package:thingsboard_app/widgets/fill_scroll_view.dart';
 import 'package:thingsboard_app/widgets/pinned_footer_scroll_view.dart';
 import 'package:thingsboard_app/widgets/tb_progress_indicator.dart';
+import 'package:thingsboard_app/widgets/title_date_row.dart';
 import 'package:thingsboard_client/thingsboard_client.dart';
 
 class SignUpPage extends HookConsumerWidget {
@@ -111,51 +112,55 @@ class _SignUpPageContent extends HookConsumerWidget {
       );
     }
 
+    final signUpButton = ReactiveFormConsumer(
+      builder: (context, formGroup, child) => ElevatedButton(
+        onPressed: form.invalid
+            ? null
+            : () {
+                _signUp(
+                  context,
+                  ref,
+                  form,
+                  selfRegistrationParams,
+                  signUpFields,
+                  recaptchaResponse,
+                  log,
+                );
+              },
+        child: Text(S.of(context).signUp),
+      ),
+    );
+    final signInRow = Wrap(
+      alignment: WrapAlignment.center,
+      crossAxisAlignment: WrapCrossAlignment.center,
+      children: [
+        Text(
+          S.of(context).alreadyHaveAnAccount,
+          textAlign: TextAlign.center,
+          style: const TextStyle(fontSize: 14, height: 20 / 14),
+        ),
+        TextButton(
+          onPressed: () => backToLogin(context),
+          child: Text(
+            S.of(context).signIn,
+            style: TextStyle(
+              color: Theme.of(context).colorScheme.primary,
+              letterSpacing: 1,
+              fontSize: 14,
+              height: 20 / 14,
+            ),
+          ),
+        ),
+      ],
+    );
+    // At large text the pinned sign-in row would take a big share of the
+    // screen, so it ends the scrolling form instead; Sign up stays pinned.
+    final signInScrolls = TitleDateRow.stacks(context);
     final footer = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ReactiveFormConsumer(
-          builder: (context, formGroup, child) => ElevatedButton(
-            onPressed: form.invalid
-                ? null
-                : () {
-                    _signUp(
-                      context,
-                      ref,
-                      form,
-                      selfRegistrationParams,
-                      signUpFields,
-                      recaptchaResponse,
-                      log,
-                    );
-                  },
-            child: Text(S.of(context).signUp),
-          ),
-        ),
-        const SizedBox(height: 8),
-        Wrap(
-          alignment: WrapAlignment.center,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: [
-            Text(
-              S.of(context).alreadyHaveAnAccount,
-              textAlign: TextAlign.center,
-              style: const TextStyle(fontSize: 14, height: 20 / 14),
-            ),
-            TextButton(
-              onPressed: () => backToLogin(context),
-              child: Text(
-                S.of(context).signIn,
-                style: TextStyle(
-                  color: Theme.of(context).colorScheme.primary,
-                  letterSpacing: 1,
-                  fontSize: 14,
-                  height: 20 / 14,
-                ),
-              ),
-            ),
-          ],
-        ),
+        signUpButton,
+        if (!signInScrolls) ...[const SizedBox(height: 8), signInRow],
         const SizedBox(height: 16),
       ],
     );
@@ -282,6 +287,7 @@ class _SignUpPageContent extends HookConsumerWidget {
                             ],
                           ),
                         ),
+                        if (signInScrolls) signInRow,
                       ],
                     ),
                   ),

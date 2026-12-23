@@ -4,6 +4,7 @@
 // found in the LICENSE file.
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:thingsboard_app/core/usecases/user_details_usecase.dart';
@@ -38,9 +39,8 @@ void main() {
     });
 
     // An iPhone SE at iOS's largest accessibility text size.
-    testWidgets('the header and security buttons wrap at the largest text', (
-      tester,
-    ) async {
+    testWidgets('at the largest text the email in the header ends with an '
+        'ellipsis and the security buttons wrap', (tester) async {
       tester.view
         ..devicePixelRatio = 2
         ..physicalSize = const Size(375 * 2, 667 * 2);
@@ -68,6 +68,20 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(tester.takeException(), isNull);
+      final header = find.text('tenant@thingsboard.org').first;
+      expect(tester.widget<Text>(header).maxLines, 1);
+      expect(tester.widget<Text>(header).overflow, TextOverflow.ellipsis);
+      expect(
+        tester.renderObject<RenderParagraph>(header).didExceedMaxLines,
+        isTrue,
+      );
+      // As on the More page: the name or email first, the role under it.
+      expect(
+        tester.getRect(header).bottom,
+        lessThanOrEqualTo(
+          tester.getRect(find.text('Tenant Administrator')).top,
+        ),
+      );
     });
   });
 }

@@ -19,6 +19,11 @@ class TitleDateRow extends StatelessWidget {
 
   static const maxSideBySideScale = 1.5;
 
+  /// Whether the text is scaled up more than [maxSideBySideScale], measured
+  /// at body text size: Android scales large sizes much less.
+  static bool stacks(BuildContext context) =>
+      MediaQuery.textScalerOf(context).scale(14) / 14 > maxSideBySideScale;
+
   final Widget title;
   final Widget date;
   final double spacing;
@@ -26,9 +31,7 @@ class TitleDateRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Measured at body text size: Android scales large sizes much less.
-    final scale = MediaQuery.textScalerOf(context).scale(14) / 14;
-    if (scale > maxSideBySideScale) {
+    if (stacks(context)) {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [title, date],

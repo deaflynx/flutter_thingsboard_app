@@ -60,16 +60,19 @@ class ProfilePreviewWidget extends HookConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
+                    // Often the email, which is also shown in full below.
+                    Text(
+                      userDetails.displayName,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TbTextStyles.titleXs.copyWith(
+                        color: AppColors.textSecondary,
+                      ),
+                    ),
                     Text(
                       getAuthorityName(context, user),
                       style: TbTextStyles.bodyMedium.copyWith(
                         color: AppColors.textTertiary,
-                      ),
-                    ),
-                    Text(
-                      userDetails.displayName,
-                      style: TbTextStyles.titleXs.copyWith(
-                        color: AppColors.textSecondary,
                       ),
                     ),
                   ],
