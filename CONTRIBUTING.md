@@ -71,7 +71,7 @@ flutter analyze        # CI fails on any info, warning or error
 flutter test
 ```
 
-CI builds the iOS app for the simulator on pull requests that change `ios/`, the local `packages/`, `pubspec.yaml` or `pubspec.lock`, or the Flutter version (`.fvmrc`). It does not build the Android app: after changing `android/`, the local `packages/`, the dependencies in `pubspec.yaml` or the Flutter version, build it once:
+In this repository (not in its private copies), CI builds the iOS app for the simulator on pull requests that change `ios/`, the local `packages/`, `pubspec.yaml` or `pubspec.lock`, or the Flutter version (`.fvmrc`). It does not build the Android app: after changing `android/`, the local `packages/`, the dependencies in `pubspec.yaml` or the Flutter version, build it once:
 
 ```bash
 flutter build apk --debug

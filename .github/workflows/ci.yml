@@ -55,8 +55,10 @@ jobs:
 
   native-changes:
     name: Native changes
-    # A push to master was checked on its pull request.
-    if: github.event_name == 'pull_request'
+    # A push to master was checked on its pull request. Only this repository:
+    # the cloud repository gets this file with its merges, and there a macOS
+    # job is billed. Skipping this job skips the iOS build too.
+    if: github.repository == 'thingsboard/flutter_thingsboard_app' && github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
